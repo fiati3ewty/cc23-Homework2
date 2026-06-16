@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+
+html {
+    font-family: "Google Sans", sans-serif;
+}
+
+body {
+    background-image: url(/pic/bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+}
+
+.nav {
+    /* border: 2px solid red; */
+    color: white;
+    min-height: 5vh;
+    text-align: right;
+}
+
+.nav div {
+    margin-right: 20%;
+}
+
+.content {
+    /* border: 2px solid green; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+    gap: 20px;
+}
+
+.content_noti {
+    font-size: 55px;
+    text-align: center;
+    color: white;
+    letter-spacing: 2px;
+}
+
+.content_load_title {
+    letter-spacing: 4px;
+    font-size: 12px;
+    color: rgb(255, 255, 255, 0.7);
+    text-align: center;
+}
+
+.content_load_bar {
+    height: 8px;
+    width: 350px;
+    background-color: white;
+    box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.15);
+}
+
+.content_load_loaded {
+    height: 8px;
+    width: 270px;
+    background-color: skyblue;
+}
+
+.content_load_percentage {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-size: 12px;
+}
+
+.content_btn_notify {
+    padding: 5px 15px;
+    margin-top: 30px;
+    background-color: skyblue;
+    border: none;
+    letter-spacing: 1px;
+    color: rgb(79, 79, 79);
+}
+
+.content_social_logo {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.content_social_logo img {
+    width: 40px;
+    padding: 3px;
+    border: 1px solid white;
+    border-radius: 50%;
+}
+
+.footer {
+    /* border: 2px solid brown; */
+    height: 5vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+/* .footer hr {
+    color: red;
+    } */
+    
+.footer div {
+        /* border: 1px solid  */
+    text-align: center;
+    width: calc(100% - 800px);
+    padding: 10px;
+    font-size: 20px;
+    color: gray;
+    letter-spacing: 1px;
+    border-top: 2px solid gray;
+}
+
